@@ -1,0 +1,18 @@
+{
+  "challenge_module": "QuantumPercolationAudit.BandEdge.Challenge",
+  "solution_module": "QuantumPercolationAudit.BandEdge.Solution",
+  "theorem_names": [
+    "QuantumPercolation.lattice_localization",
+    "QuantumPercolation.dynamical_localization",
+    "QuantumPercolation.infinite_cluster_localization",
+    "QuantumPercolation.lattice_rank",
+    "QuantumPercolation.infinite_cluster_rank"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
