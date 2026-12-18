@@ -158,7 +158,7 @@ The comparator itself is run as in [`.github/workflows/comparator.yml`](.github/
 ## How this was built
 
 The paper is AI-generated.
-Ahmed Bou-Rabee and Lingfu Zhang posed the problem together.
+Ahmed Bou-Rabee and Lingfu Zhang discussed the problem.
 GPT-6.3 Astra developed the proofs and revised them with GPT-6.2 Sol, as the note on the first page of the paper and its section on the use of artificial intelligence describe.
 The Lean code was written with AI assistance, under the direction of Ahmed Bou-Rabee.
 Every proof is checked by the Lean kernel.
