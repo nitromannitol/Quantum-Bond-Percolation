@@ -66,16 +66,26 @@ The proof is a multiscale analysis: it groups the bonds at each odd site, square
 
 File paths are relative to [`QuantumPercolation/`](QuantumPercolation).
 
-How to read the statements.
-`bondLaw d p` is the law of the bonds, and a configuration `ω : Config d` records each bond by its lower endpoint and its direction.
-`H ω` is the operator above, and `cluster ω a` is the cluster of the site `a`.
-A `Calculus` is the spectral theorem in the form used (see [What is assumed](#what-is-assumed)).
-For `X : Calculus`, `latticeResolution X ω` and `componentResolution ω a X` are the spectral projections and Borel functions of $H$ and of its restriction to `cluster ω a`.
-`Localized` states the conclusion of Theorem 1.1 for one operator, with the statements on algebraic and transcendental energies.
-`edgeWidth d L` is $\varepsilon$ for $L=2^n$, and `edgeRate d p / 128` is $\gamma$.
-`EdgeEvent p L ω` contains the bound (1.3) for $T=H$ with $R_x$ = `edgeRadius p L ω x`, and `uniformMoment` is the moment bound (1.4) with $c=1/4$.
-In Theorem 1.2, `criticalProbability d` is $p_c(d)$, and `PathComparison A ω` bounds the graph distance by $A|x-y|_\infty$ plus a random term $B_x$.
-`GraphLocalized` is conclusion (i) with $\mu=\gamma/A$, and `ComponentRank` contains conclusion (ii).
+How to read the statements:
+
+| Lean name | Meaning |
+| --- | --- |
+| `bondLaw d p` | The law of the bonds |
+| `ω : Config d` | A bond configuration, recording each bond by its lower endpoint and its direction |
+| `H ω` | The operator $H$ |
+| `cluster ω a` | The cluster of the site `a` |
+| `Calculus` | The spectral theorem in the form used (see [What is assumed](#what-is-assumed)) |
+| `latticeResolution X ω` | For `X : Calculus`, the spectral projections and Borel functions of $H$ |
+| `componentResolution ω a X` | The same for the restriction of $H$ to `cluster ω a` |
+| `Localized` | The conclusion of Theorem 1.1 for one operator, with the statements on algebraic and transcendental energies |
+| `edgeWidth d L` | $\varepsilon$, for $L=2^n$ |
+| `edgeRate d p / 128` | $\gamma$ |
+| `EdgeEvent p L ω` | A property of the configuration that includes the bound (1.3) for $T=H$, with $R_x$ given by `edgeRadius p L ω x` |
+| `uniformMoment` | The moment bound (1.4), with $c=1/4$ |
+| `criticalProbability d` | $p_c(d)$ |
+| `PathComparison A ω` | The graph distance from $x$ to $y$ is at most $A\lVert x-y\rVert_\infty$ plus a random term $B_x$ |
+| `GraphLocalized` | Conclusion (i) of Theorem 1.2, with $\mu=\gamma/A$ |
+| `ComponentRank` | Contains conclusion (ii) of Theorem 1.2 |
 
 ## All numbered results
 
