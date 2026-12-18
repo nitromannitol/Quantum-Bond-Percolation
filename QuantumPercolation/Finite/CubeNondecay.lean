@@ -1,6 +1,6 @@
 import QuantumPercolation.Finite.CubeSlowMode
 
-/-! The algebraic cube mode constructions admit eigenfunctions without
+/-! The algebraic cube mode constructions give eigenfunctions without
 exponential decay, including modes supported on one open component. -/
 namespace QuantumPercolation.Finite
 open LatticeProb
